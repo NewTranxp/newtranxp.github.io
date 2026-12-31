@@ -1,0 +1,1 @@
+Các nhân vật trong thư mục này do app Game Bài Học New Tran tự vẽ (cong-cu/ve-tro/ve.mjs). (c) 2026 Mr. Tân Trần Ngọc.
