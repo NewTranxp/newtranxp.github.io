@@ -1,0 +1,8 @@
+Thu muc nay chua thanh phan nguon mo, giu nguyen giay phep cua tung ben:
+
+1. vi.onnx: giong doc tieng Viet vi_VN-vais1000-medium (ban luong tu hoa int8) cua du an Piper, https://github.com/rhasspy/piper
+   Huan luyen tu bo du lieu VAIS-1000 Vietnamese Speech Synthesis Corpus, https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+   Giay phep Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+   Ban int8 lay tu https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+2. ort.wasm.min.js, ort-wasm-simd.wasm: ONNX Runtime Web 1.17.3, (c) Microsoft Corporation, giay phep MIT, https://github.com/microsoft/onnxruntime
+3. am.json: bang am tiet tieng Viet, tao bang espeak-ng (chi la bang ma am, khong kem ma nguon espeak-ng)
